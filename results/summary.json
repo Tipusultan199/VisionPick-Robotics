@@ -1,0 +1,61 @@
+{
+  "Dim light best": {
+    "complete": 40,
+    "parts": 240,
+    "lot_mean_s": 37.80499999999999
+  },
+  "Nominal best": {
+    "complete": 40,
+    "parts": 240,
+    "lot_mean_s": 37.7955
+  },
+  "Nominal direct": {
+    "complete": 0,
+    "parts": 0,
+    "lot_mean_s": null
+  },
+  "Nominal fixed": {
+    "complete": 38,
+    "parts": 235,
+    "lot_mean_s": 44.645789473684225
+  },
+  "Nominal medium": {
+    "complete": 40,
+    "parts": 240,
+    "lot_mean_s": 42.14149999999999
+  },
+  "Occluded best": {
+    "complete": 0,
+    "parts": 0,
+    "lot_mean_s": null
+  },
+  "Severe dimming best": {
+    "complete": 0,
+    "parts": 0,
+    "lot_mean_s": null
+  },
+  "paired_seconds_saved": {
+    "n": 40,
+    "mean": 4.345999999999999,
+    "ci95": [
+      4.103987499999999,
+      4.593499999999998
+    ]
+  },
+  "pick_mm": {
+    "mean": 0.30623708175140746,
+    "p95": 0.5621246678061881
+  },
+  "pick_deg": {
+    "mean": 0.2966769520591829,
+    "p95": 0.694263482096164
+  },
+  "place_mm": {
+    "mean": 0.6535250467548023,
+    "p95": 1.3004280526608627
+  },
+  "verify_mm": {
+    "mean": 0.7376543099704482,
+    "p95": 1.435543183867329
+  }
+}

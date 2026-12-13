@@ -1,0 +1,4 @@
+1. Open VisionPick.html in Chrome or Edge for the offline demonstration.
+2. Choose Placement slip, then Load trace. Watch the second placement fail.
+3. To run new seeds on Windows, install Python 3.12 and open Start.bat.
+4. Open README.md for reproducibility, limitations and further exercises.

@@ -1,0 +1,23 @@
+test_detectors (test_system.CameraTests.test_detectors) ... ok
+test_offline_input (test_system.CameraTests.test_offline_input) ... ok
+test_period (test_system.CameraTests.test_period) ... ok
+test_planar_data_refused (test_system.CameraTests.test_planar_data_refused) ... ok
+test_projection_and_inlier_rejection (test_system.CameraTests.test_projection_and_inlier_rejection) ... ok
+test_shape (test_system.CameraTests.test_shape) ... ok
+test_abstain (test_system.CellTests.test_abstain) ... ok
+test_counter_and_slots (test_system.CellTests.test_counter_and_slots) ... ok
+test_paired (test_system.CellTests.test_paired) ... ok
+test_recovery (test_system.CellTests.test_recovery) ... ok
+test_repeatability (test_system.CellTests.test_repeatability) ... ok
+test_slip (test_system.CellTests.test_slip) ... ok
+test_transaction (test_system.CellTests.test_transaction) ... ok
+test_collision (test_system.MotionTests.test_collision) ... ok
+test_dynamics_limits (test_system.MotionTests.test_dynamics_limits) ... ok
+test_forward_inverse (test_system.MotionTests.test_forward_inverse) ... ok
+test_planned_edges (test_system.MotionTests.test_planned_edges) ... ok
+test_unreachable (test_system.MotionTests.test_unreachable) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.750s
+
+OK

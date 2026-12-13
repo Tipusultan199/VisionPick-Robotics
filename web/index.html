@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VisionPick Robotics</title><link rel="stylesheet" href="style.css">
+<main>
+<header><b class="logo">⌖</b><h1>VisionPick <span>Robotics</span></h1><div class="spacer"></div><small id="env">LOCAL SIMULATOR</small><button id="export">Export trace ↓</button></header>
+<div class="config">
+<label>Scenario<select id="scenario"><option>Nominal</option><option>Dim light</option><option>Occluded</option><option>Vacuum loss</option><option>Stale reply</option><option>Blocked</option><option>Placement slip</option><option>Camera drift</option><option>Severe dimming</option></select></label>
+<label>Planner<select id="method"><option value="best">Fastest feasible</option><option value="medium">Fixed lift · 211 mm</option><option value="fixed">Fixed lift · 253 mm</option><option value="direct">Direct only</option></select></label>
+<label>Scene seed<input type="number" id="seed" min="0" max="99999" value="42"></label>
+<button id="run" class="primary">Run simulation ↗</button>
+</div>
+<div id="notice" role="status"></div>
+<div class="grid">
+<section class="viewer">
+<div class="row"><h2>Robot cell</h2><strong id="stage">Loading</strong><div class="spacer"></div><button id="angle">View ↻</button></div>
+<div id="canvas"></div>
+<div class="legend"><span>● Infeed</span><span>▧ Fixture</span><span>▢ Destination</span><span>━ TCP path</span></div>
+<div class="controls"><button id="home" title="Rewind">↺</button><button id="play">▶ Play</button><input type="range" id="seek" min="0" step=".01" value="0" aria-label="Timeline"><small id="clock"></small><select aria-label="Speed" id="speed"><option>0.5×</option><option>1×</option><option selected>2×</option><option>4×</option></select></div>
+<div id="joints"></div>
+</section>
+<section class="camera"><div class="row"><h2>Inspection camera</h2><small id="frame"></small></div><img id="photo" alt="Overhead inspection with measured poses"><div class="metrics" id="vision"></div></section>
+</div>
+<div class="grid lower">
+<section><div class="row"><h2>Placement checks</h2><small id="yield"></small></div><div class="scroll"><table><thead><tr><th>ID</th><th>Part</th><th>Route</th><th>Pick error</th><th>Camera residual</th><th>Result</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section><div class="row"><h2>Event log</h2><small>SIM TIME</small></div><div id="events"></div></section>
+</div>
+<footer>VP-06 &nbsp; / &nbsp; Six-axis model · synthetic RGB frames · simulated time · no machine outputs</footer>
+</main><script type="module" src="ui.js"></script></html>
